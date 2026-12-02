@@ -15,19 +15,10 @@
 
 ---
 
-## Perfil
+About
+<p align="center"> <a href="https://luisvalenzuela25.github.io/"> <img src="https://terminal-identity-opal.vercel.app/api?name=Luis+Valenzuela&amp;username=luisvalenzuela25&amp;role=Ingenier%C3%ADa+Inform%C3%A1tica&amp;status=8.%C2%BA+ciclo+%C2%B7+UPCH+%C2%B7+Lima%2C+Per%C3%BA&amp;command=whoami&amp;provider=amber&amp;theme=velvet&amp;avatar=LV&amp;pattern=grid&amp;width=1000&amp;showContribs=off&amp;showLangs=off&amp;barStyle=blocks&amp;motion=scan&amp;bio=Con%20experiencia%20en%20BI%2C%20traducci%C3%B3n%20neuronal%20con%20Transformers%2C%20pruebas%20de%20APIs%20y%20soporte%20TI.%0A%0ABusco%20pr%C3%A1cticas%20donde%20aportar%20y%20seguir%20creciendo.%0A%0AFuera%20del%20c%C3%B3digo%3A%20f%C3%BAtbol%2C%20viajes%2C%20m%C3%BAsica%20y%20series." width="100%" alt="Luis Valenzuela, estudiante de octavo ciclo de Ingeniería Informática en la UPCH, Lima. Con experiencia en BI, Maching Learning, Desarrollo de Software. Busco prácticas donde aportar y seguir creciendo. Fuera del código: fútbol, viajes, música y series." /> </a> </p>
 
-<p align="center">
-  <a href="https://luisvalenzuela25.github.io/">
-    <img
-      src="https://terminal-identity-opal.vercel.app/api?name=Luis+Valenzuela&amp;username=luisvalenzuela25&amp;role=Ingenier%C3%ADa+Inform%C3%A1tica&amp;status=8.%C2%BA+ciclo+%C2%B7+UPCH+%C2%B7+Lima%2C+Per%C3%BA&amp;command=whoami&amp;provider=amber&amp;theme=velvet&amp;avatar=LV&amp;pattern=grid&amp;width=1000&amp;showContribs=off&amp;showLangs=off&amp;barStyle=blocks&amp;motion=scan&amp;bio=Soy%20Luis%20Martin%20Valenzuela%20Valer.%0A%0AMe%20gusta%20entender%20los%20problemas%20y%20comprobar%20si%20las%20soluciones%20realmente%20ayudan.%20He%20preparado%20datos%20acad%C3%A9micos%2C%20entrenado%20modelos%20de%20traducci%C3%B3n%20y%20probado%20servicios%20backend.%0A%0ABusco%20pr%C3%A1cticas%20y%20proyectos%20en%20datos%20y%20software%2C%20mientras%20contin%C3%BAo%20mi%20formaci%C3%B3n%20en%20ciberseguridad.%0A%0AFuera%20del%20c%C3%B3digo%3A%20f%C3%BAtbol%2C%20viajes%2C%20m%C3%BAsica%20y%20series."
-      width="100%"
-      alt="Soy Luis Martin Valenzuela Valer, estudiante de Ingeniería Informática en la UPCH. He preparado datos académicos, entrenado modelos de traducción y probado servicios backend. Busco prácticas y proyectos en datos y software, mientras continúo mi formación en ciberseguridad. Me gustan el fútbol, los viajes, la música y las series."
-    />
-  </a>
-</p>
-
-## Habilidades
+## Skills
 
 ### Ciencia de datos y machine learning
 
@@ -62,7 +53,7 @@ OWASP Top 10 · pentesting web (SQLi, XSS) · operaciones SOC
 
 </details>
 
-## Experiencia
+## Experience
 
 **Rotación en Tecnologías de la Información** · Clínica Dental Docente, UPCH  
 Octubre de 2026 – actualidad
@@ -71,8 +62,7 @@ Octubre de 2026 – actualidad
 - Documentación de procedimientos para usuarios y apoyo en aplicaciones internas.
 - Propuesta de digitalización del ingreso de pacientes, con análisis del flujo actual, alcance, riesgos y piloto.
 
-## Certificaciones
-
+## Certifications
 <p>
   <a href="https://luisvalenzuela25.github.io/docs/bifpc.pdf"><img src="https://img.shields.io/badge/Business_Intelligence-CertiProf_%C2%B7_2026-B8A6FC?style=for-the-badge&amp;labelColor=252337" alt="Business Intelligence Foundation Professional Certificate · CertiProf · 2026" /></a>
   <a href="https://luisvalenzuela25.github.io/docs/pentesting.pdf"><img src="https://img.shields.io/badge/Pentesting_Web-UNI_%C2%B7_2026-8EB8E5?style=for-the-badge&amp;labelColor=252337" alt="Pentesting web · UNI · 2026" /></a>
@@ -83,7 +73,8 @@ Octubre de 2026 – actualidad
   <a href="https://luisvalenzuela25.github.io/docs/scrum.pdf"><img src="https://img.shields.io/badge/Scrum_Foundation-CertiProf_%C2%B7_2023-A4ABD6?style=for-the-badge&amp;labelColor=252337" alt="Scrum Foundation Professional Certificate · CertiProf · 2023" /></a>
 </p>
 
-## Snake
+## Activity
+
 
 <p align="center">
   <picture>
