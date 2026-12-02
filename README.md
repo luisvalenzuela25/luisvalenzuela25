@@ -27,12 +27,6 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://luisvalenzuela25.github.io/">
-    <strong>Explora mis proyectos y sus evidencias ↗</strong>
-  </a>
-</p>
-
 ## Habilidades
 
 ### Ciencia de datos y machine learning
