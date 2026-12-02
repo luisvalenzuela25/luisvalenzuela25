@@ -83,7 +83,7 @@ Octubre de 2026 – actualidad
   <a href="https://luisvalenzuela25.github.io/docs/scrum.pdf"><img src="https://img.shields.io/badge/Scrum_Foundation-CertiProf_%C2%B7_2023-A4ABD6?style=for-the-badge&amp;labelColor=252337" alt="Scrum Foundation Professional Certificate · CertiProf · 2023" /></a>
 </p>
 
-## Actividad en GitHub
+## Snake
 
 <p align="center">
   <picture>
