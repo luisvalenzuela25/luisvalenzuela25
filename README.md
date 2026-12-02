@@ -14,7 +14,7 @@
 
 </div>
 
-## Sobre mí
+## ABOUT ME
 
 Soy **Luis Martin Valenzuela Valer**, estudiante de octavo ciclo en la UPCH. Me gusta entender un problema antes de elegir las herramientas: revisar los datos, probar una solución y explicar las decisiones que tomé.
 
@@ -55,6 +55,9 @@ Trabajar con usuarios me está ayudando a escuchar mejor, explicar las solucione
 
 <br />
 
+
+## Contribution Snake
+
 | Certificación | Institución | Año |
 | :--- | :--- | :---: |
 | [Business Intelligence Foundation Professional Certificate](https://luisvalenzuela25.github.io/docs/bifpc.pdf) | CertiProf | 2026 |
@@ -66,8 +69,6 @@ Trabajar con usuarios me está ayudando a escuchar mejor, explicar las solucione
 | [Scrum Foundation Professional Certificate](https://luisvalenzuela25.github.io/docs/scrum.pdf) | CertiProf | 2023 |
 
 </details>
-
-## Actividad en GitHub
 
 <p align="center">
 <picture>
