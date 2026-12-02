@@ -73,8 +73,6 @@ Octubre de 2026 – actualidad
 
 ## Certificaciones
 
-Cada insignia abre el certificado correspondiente.
-
 <p>
   <a href="https://luisvalenzuela25.github.io/docs/bifpc.pdf"><img src="https://img.shields.io/badge/Business_Intelligence-CertiProf_%C2%B7_2026-B8A6FC?style=for-the-badge&amp;labelColor=252337" alt="Business Intelligence Foundation Professional Certificate · CertiProf · 2026" /></a>
   <a href="https://luisvalenzuela25.github.io/docs/pentesting.pdf"><img src="https://img.shields.io/badge/Pentesting_Web-UNI_%C2%B7_2026-8EB8E5?style=for-the-badge&amp;labelColor=252337" alt="Pentesting web · UNI · 2026" /></a>
