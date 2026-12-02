@@ -24,53 +24,6 @@ Soy **Luis Martin Valenzuela Valer**, estudiante de octavo ciclo en la UPCH. Me 
 
 Actualmente realizo una rotación en TI en la **Clínica Dental Docente UPCH**, donde apoyo a usuarios, documento procedimientos y participo en propuestas de mejora.
 
-## Proyectos destacados
-
-### 01 · Seguimiento y planificación académica
-
-**Power BI · Python · Power Query**
-
-Solución de inteligencia de negocios para consultar el avance académico de estudiantes de Ingeniería Ambiental y comparar escenarios de habilitación de cursos para 2027-1.
-
-**Mi aporte:** liderazgo técnico, preparación y validación de datos, revisión de reglas curriculares y desarrollo de vistas de análisis.
-
-> Los escenarios representan habilitación potencial; no garantizan matrícula ni demanda efectiva. El repositorio público comparte documentación y consultas, sin exponer datos personales.
-
-[Repositorio →](https://github.com/luisvalenzuela25/Dashboard-seguimiento-academico-powerbi) · [Caso y evidencias →](https://luisvalenzuela25.github.io/proyectos/planificacion-academica/)
-
-### 02 · Traductor neuronal inglés–español
-
-**Python · PyTorch · SentencePiece**
-
-Proyecto académico de entrenamiento de modelos Transformer, comparando tokenización por palabras y subpalabras BPE sobre **880.078 pares de oraciones depurados de OpenSubtitles2018**.
-
-**Mi aporte:** preparación del corpus y participación en el entrenamiento y la evaluación de los modelos.
-
-[Repositorio →](https://github.com/josemaames/Proyecto-Traductor-) · [Caso y evidencias →](https://luisvalenzuela25.github.io/proyectos/traductor-neuronal/)
-
-### 03 · Motor Tarifario Inteligente
-
-**TypeScript · Docker Compose · PostgreSQL · MongoDB · Redis · Postman**
-
-Prototipo académico de movilidad y negociación de tarifas, con estimación previa al viaje, recálculo final y vistas según el rol del usuario.
-
-**Mi aporte:** apoyo en backend e integración de servicios, pruebas funcionales de APIs REST y WebSocket, y comprobación de persistencia y caché.
-
-[Repositorio →](https://github.com/die-go12/Motor-Tarifario-Inteligente-para-inDrive-en-Lima-Metropolitana) · [Caso y evidencias →](https://luisvalenzuela25.github.io/proyectos/motor-tarifario/)
-
-<details>
-<summary><strong>Otros proyectos y contribuciones</strong></summary>
-
-<br />
-
-| Proyecto | Trabajo realizado | Tecnologías |
-| :--- | :--- | :--- |
-| [Residuos sólidos municipales en Perú](https://github.com/luisvalenzuela25/proyecto-de-programacion_avanzada) | Preparación de datos y visualizaciones para explorar información regional. | Python · Pandas · Streamlit |
-| [Monitoreo de eclosión de tortugas marinas](https://github.com/FRANKEVIN25/GRUPO_4_PROYECTOS) | Participación en un prototipo que integra software, hardware y diseño de componentes. | Raspberry Pi · SQL · Onshape |
-| [Plataforma de ticketing](https://github.com/ticketing-app-upch/backend-php) | Contribuciones al backend: revisión de eventos, autenticación, verificación de reCAPTCHA y pruebas automatizadas. | PHP · Laravel · Docker |
-
-</details>
-
 ## Herramientas con las que trabajo
 
 <p align="center">
