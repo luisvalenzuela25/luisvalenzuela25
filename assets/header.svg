@@ -9,7 +9,7 @@
   <title id="title">Luis Valenzuela</title>
   <desc id="description">
     Ciencia de Datos, Desarrollo de Software y Ciberseguridad.
-    Ingeniería Informática, UPCH. Lima, Perú.
+    Ingeniería Informática. Lima, Perú.
   </desc>
 
   <defs>
@@ -121,7 +121,7 @@
       font-size="13"
       letter-spacing="4"
       opacity="0.85"
-    >INGENIERÍA INFORMÁTICA · UPCH</text>
+    >INGENIERÍA INFORMÁTICA</text>
 
     <text
       x="600"
