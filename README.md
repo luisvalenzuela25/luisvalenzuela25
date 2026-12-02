@@ -18,14 +18,20 @@
 ## Perfil
 
 <p align="center">
-  <img src="https://terminal-identity-opal.vercel.app/api?name=Luis+Valenzuela&amp;username=luisvalenzuela25&amp;role=Ingenier%C3%ADa+Inform%C3%A1tica&amp;status=8.%C2%BA+ciclo+%C2%B7+UPCH+%C2%B7+Lima%2C+Per%C3%BA&amp;command=whoami&amp;provider=amber&amp;theme=velvet&amp;avatar=LV&amp;pattern=grid&amp;width=1000&amp;showContribs=off&amp;showLangs=off&amp;barStyle=blocks&amp;motion=scan" width="100%" alt="Tarjeta de Luis Valenzuela: Ingeniería Informática, octavo ciclo, UPCH, Lima, Perú." />
+  <a href="https://luisvalenzuela25.github.io/">
+    <img
+      src="https://terminal-identity-opal.vercel.app/api?name=Luis+Valenzuela&amp;username=luisvalenzuela25&amp;role=Ingenier%C3%ADa+Inform%C3%A1tica&amp;status=8.%C2%BA+ciclo+%C2%B7+UPCH+%C2%B7+Lima%2C+Per%C3%BA&amp;command=whoami&amp;provider=amber&amp;theme=velvet&amp;avatar=LV&amp;pattern=grid&amp;width=1000&amp;showContribs=off&amp;showLangs=off&amp;barStyle=blocks&amp;motion=scan&amp;bio=Soy%20Luis%20Martin%20Valenzuela%20Valer.%0A%0AMe%20gusta%20entender%20los%20problemas%20y%20comprobar%20si%20las%20soluciones%20realmente%20ayudan.%20He%20preparado%20datos%20acad%C3%A9micos%2C%20entrenado%20modelos%20de%20traducci%C3%B3n%20y%20probado%20servicios%20backend.%0A%0ABusco%20pr%C3%A1cticas%20y%20proyectos%20en%20datos%20y%20software%2C%20mientras%20contin%C3%BAo%20mi%20formaci%C3%B3n%20en%20ciberseguridad.%0A%0AFuera%20del%20c%C3%B3digo%3A%20f%C3%BAtbol%2C%20viajes%2C%20m%C3%BAsica%20y%20series."
+      width="100%"
+      alt="Soy Luis Martin Valenzuela Valer, estudiante de Ingeniería Informática en la UPCH. He preparado datos académicos, entrenado modelos de traducción y probado servicios backend. Busco prácticas y proyectos en datos y software, mientras continúo mi formación en ciberseguridad. Me gustan el fútbol, los viajes, la música y las series."
+    />
+  </a>
 </p>
 
-Soy **Luis Martin Valenzuela Valer**. Me gusta entender cómo funciona un problema y comprobar si la solución realmente ayuda: he preparado datos académicos, entrenado modelos de traducción y probado servicios backend.
-
-Busco prácticas y proyectos donde aportar en datos y software, mientras sigo formándome en ciberseguridad. Fuera del código: fútbol, viajar, música y series.
-
-Los proyectos y las evidencias de cada caso están en mi [**portafolio**](https://luisvalenzuela25.github.io/).
+<p align="center">
+  <a href="https://luisvalenzuela25.github.io/">
+    <strong>Explora mis proyectos y sus evidencias ↗</strong>
+  </a>
+</p>
 
 ## Habilidades
 
