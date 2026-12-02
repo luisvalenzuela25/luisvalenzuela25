@@ -15,7 +15,7 @@
 
 ---
 
-About
+## About
 <p align="center"> <a href="https://luisvalenzuela25.github.io/"> <img src="https://terminal-identity-opal.vercel.app/api?name=Luis+Valenzuela&amp;username=luisvalenzuela25&amp;role=Ingenier%C3%ADa+Inform%C3%A1tica&amp;status=8.%C2%BA+ciclo+%C2%B7+UPCH+%C2%B7+Lima%2C+Per%C3%BA&amp;command=whoami&amp;provider=amber&amp;theme=velvet&amp;avatar=LV&amp;pattern=grid&amp;width=1000&amp;showContribs=off&amp;showLangs=off&amp;barStyle=blocks&amp;motion=scan&amp;bio=Con%20experiencia%20en%20BI%2C%20traducci%C3%B3n%20neuronal%20con%20Transformers%2C%20pruebas%20de%20APIs%20y%20soporte%20TI.%0A%0ABusco%20pr%C3%A1cticas%20donde%20aportar%20y%20seguir%20creciendo.%0A%0AFuera%20del%20c%C3%B3digo%3A%20f%C3%BAtbol%2C%20viajes%2C%20m%C3%BAsica%20y%20series." width="100%" alt="Luis Valenzuela, estudiante de octavo ciclo de Ingeniería Informática en la UPCH, Lima. Con experiencia en BI, Maching Learning, Desarrollo de Software. Busco prácticas donde aportar y seguir creciendo. Fuera del código: fútbol, viajes, música y series." /> </a> </p>
 
 ## Skills
