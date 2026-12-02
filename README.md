@@ -13,123 +13,79 @@
   <a href="mailto:luismartinvv25@gmail.com"><img src="https://img.shields.io/badge/CONTACTO-252337?style=for-the-badge&amp;logo=gmail&amp;logoColor=B8A6FC" alt="Escribirme un correo" /></a>
 </p>
 
-<p align="center">
-  <a href="#about-me">About Me</a> ·
-  <a href="#skills">Skills</a> ·
-  <a href="#experience">Experience</a> ·
-  <a href="#certifications">Certifications</a> ·
-  <a href="#github-activity">GitHub Activity</a>
-</p>
-
 ---
 
-## About Me
+## Perfil
 
 <p align="center">
-  <a href="https://luisvalenzuela25.github.io/">
-    <img src="https://terminal-identity-opal.vercel.app/api?name=Luis+Valenzuela&amp;username=luisvalenzuela25&amp;role=Estudiante+%C2%B7+UPCH&amp;tagline=Ciencia+de+Datos+%C2%B7+Desarrollo+de+Software+%C2%B7+Ciberseguridad&amp;status=UPCH+%C2%B7+8.%C2%BA+ciclo+%C2%B7+Lima%2C+Per%C3%BA&amp;command=whoami&amp;provider=amber&amp;theme=velvet&amp;avatar=LV&amp;pattern=grid&amp;width=1000&amp;showContribs=off&amp;showLangs=on&amp;langCount=5&amp;langStyle=icons&amp;iconSize=md&amp;barStyle=blocks&amp;motion=scan&amp;bio=-+%2A%2ADatos%3A%2A%2A+an%C3%A1lisis%2C+visualizaci%C3%B3n+y+aprendizaje+autom%C3%A1tico.%0A-+%2A%2ASoftware%3A%2A%2A+backend%2C+integraci%C3%B3n+y+pruebas+de+APIs.%0A-+%2A%2ASeguridad%3A%2A%2A+formaci%C3%B3n+en+pentesting+web+y+operaciones+SOC." width="100%" alt="Tarjeta de Luis Valenzuela: estudiante de Ingeniería Informática en UPCH, octavo ciclo. Intereses en ciencia de datos, desarrollo de software y ciberseguridad." />
-  </a>
+  <img src="https://terminal-identity-opal.vercel.app/api?name=Luis+Valenzuela&amp;username=luisvalenzuela25&amp;role=Ingenier%C3%ADa+Inform%C3%A1tica&amp;status=8.%C2%BA+ciclo+%C2%B7+UPCH+%C2%B7+Lima%2C+Per%C3%BA&amp;command=whoami&amp;provider=amber&amp;theme=velvet&amp;avatar=LV&amp;pattern=grid&amp;width=1000&amp;showContribs=off&amp;showLangs=off&amp;barStyle=blocks&amp;motion=scan" width="100%" alt="Tarjeta de Luis Valenzuela: Ingeniería Informática, octavo ciclo, UPCH, Lima, Perú." />
 </p>
 
-Soy **Luis Martin Valenzuela Valer**, estudiante de octavo ciclo de Ingeniería Informática en la **Universidad Peruana Cayetano Heredia**, en Lima, Perú.
+Soy **Luis Martin Valenzuela Valer**. Me gusta entender cómo funciona un problema y comprobar si la solución realmente ayuda: he preparado datos académicos, entrenado modelos de traducción y probado servicios backend.
 
-Me gusta entender cómo funciona un problema y comprobar si la solución realmente ayuda. En mis proyectos he preparado datos académicos, entrenado modelos de traducción y participado en el desarrollo y las pruebas de servicios backend.
+Busco prácticas y proyectos donde aportar en datos y software, mientras sigo formándome en ciberseguridad. Fuera del código: fútbol, viajar, música y series.
 
-- **Ciencia de Datos:** convertir registros en información que se pueda explorar y explicar.
-- **Desarrollo de Software:** integrar servicios, revisar su comportamiento y documentar las decisiones.
-- **Ciberseguridad:** continuar mi formación en pentesting web y operaciones SOC, con interés en seguridad de aplicaciones.
+Los proyectos y las evidencias de cada caso están en mi [**portafolio**](https://luisvalenzuela25.github.io/).
 
-En mi [**portafolio**](https://luisvalenzuela25.github.io/) encontrarás los proyectos, mi aporte individual y las evidencias de cada caso.
+## Habilidades
 
-## Skills
+### Ciencia de datos y machine learning
 
-### Data Science & Machine Learning
+<p><a href="https://github.com/tandpfun/skill-icons"><img src="./assets/skills-data.svg" height="48" alt="Python, PyTorch y Scikit-learn" /></a></p>
 
-<p>
-  <a href="https://github.com/tandpfun/skill-icons"><img src="./assets/skills-data.svg" height="48" alt="Python, PyTorch y Scikit-learn" /></a>
-</p>
+SQL · Power BI · Pandas · NumPy · Matplotlib · Streamlit · NLP con Transformers y SentencePiece
 
-**Análisis y visualización:** SQL · Power BI · Pandas · NumPy · Matplotlib · Streamlit  
-**Aprendizaje automático y NLP:** PyTorch · Scikit-learn · Transformers · SentencePiece
+### Desarrollo de software y pruebas
 
-### Software Development & Testing
+<p><a href="https://github.com/tandpfun/skill-icons"><img src="./assets/skills-software.svg" height="48" alt="TypeScript, JavaScript, PHP, Laravel, HTML, CSS y Postman" /></a></p>
 
-<p>
-  <a href="https://github.com/tandpfun/skill-icons"><img src="./assets/skills-software.svg" height="48" alt="TypeScript, JavaScript, PHP, Laravel, HTML, CSS y Postman" /></a>
-</p>
+APIs REST · WebSocket · pruebas funcionales
 
-**Desarrollo:** TypeScript · JavaScript · PHP · Laravel · HTML · CSS  
-**Integración y calidad:** APIs REST · WebSocket · Postman · pruebas funcionales
+### Ciberseguridad
 
-### Databases & Development Tools
+OWASP Top 10 · pentesting web (SQLi, XSS) · operaciones SOC
 
-<p>
-  <a href="https://github.com/tandpfun/skill-icons"><img src="./assets/skills-tools.svg" height="48" alt="PostgreSQL, MySQL, MongoDB, Redis, Docker, Git y GitHub" /></a>
-</p>
+### Bases de datos y herramientas
 
-**Persistencia y caché:** PostgreSQL · MySQL · MongoDB · Redis  
-**Entorno de trabajo:** Docker Compose · Git · GitHub
+<p><a href="https://github.com/tandpfun/skill-icons"><img src="./assets/skills-tools.svg" height="48" alt="PostgreSQL, MySQL, MongoDB, Redis, Docker, Git y GitHub" /></a></p>
 
 <details>
-<summary><strong>More Skills · Prototipado, seguridad y colaboración</strong></summary>
+<summary><strong>Más · prototipado, colaboración e idiomas</strong></summary>
 
 <br />
 
-<p>
-  <a href="https://github.com/tandpfun/skill-icons"><img src="./assets/skills-more.svg" height="48" alt="Raspberry Pi, Arduino y C++" /></a>
-</p>
+<p><a href="https://github.com/tandpfun/skill-icons"><img src="./assets/skills-more.svg" height="48" alt="Raspberry Pi, Arduino y C++" /></a></p>
 
-- **Prototipado:** Raspberry Pi · Arduino · Onshape.
-- **Otros conocimientos de programación:** C++.
-- **Ciberseguridad — formación:** OWASP Top 10 · pentesting web · SQLi · XSS · operaciones SOC.
-- **Colaboración:** Jira · Scrum · documentación técnica y comunicación con usuarios.
-- **Idiomas:** español nativo · inglés intermedio.
+- **Prototipado:** Onshape
+- **Colaboración:** Jira · Scrum
+- **Idiomas:** español nativo · inglés intermedio
 
 </details>
 
-## Experience
+## Experiencia
 
-**Rotación en Tecnologías de la Información**  
-Clínica Dental Docente · UPCH | Octubre de 2026 – actualidad
+**Rotación en Tecnologías de la Información** · Clínica Dental Docente, UPCH  
+Octubre de 2026 – actualidad
 
-- Atención de incidencias de hardware, software e impresoras; apoyo en conectividad y actualizaciones de seguridad.
+- Atención de incidencias de hardware, software e impresoras; apoyo en conectividad y parches de seguridad.
 - Documentación de procedimientos para usuarios y apoyo en aplicaciones internas.
-- Análisis del ingreso de pacientes y elaboración de una propuesta de digitalización con alcance, riesgos y planificación de un piloto.
+- Propuesta de digitalización del ingreso de pacientes, con análisis del flujo actual, alcance, riesgos y piloto.
 
-Trabajar con usuarios me está ayudando a escuchar mejor, explicar las soluciones con claridad y dejar documentación que otras personas puedan utilizar.
+## Certificaciones
 
-## Certifications
-
-Credenciales en datos, ciberseguridad, tecnología y trabajo colaborativo. Cada insignia abre el certificado correspondiente.
+Cada insignia abre el certificado correspondiente.
 
 <p>
-  <a href="https://luisvalenzuela25.github.io/docs/bifpc.pdf"><img src="https://img.shields.io/badge/Business_Intelligence-CertiProf-B8A6FC?style=for-the-badge&amp;labelColor=252337" alt="Business Intelligence Foundation Professional Certificate · CertiProf · 2026" /></a>
-  <a href="https://luisvalenzuela25.github.io/docs/pentesting.pdf"><img src="https://img.shields.io/badge/Pentesting_Web-UNI-8EB8E5?style=for-the-badge&amp;labelColor=252337" alt="Pentesting web · UNI · 2026" /></a>
-  <a href="https://luisvalenzuela25.github.io/docs/cybersoc.pdf"><img src="https://img.shields.io/badge/CyberSOC-UNI-86C8BA?style=for-the-badge&amp;labelColor=252337" alt="CyberSOC · UNI · 2026" /></a>
-  <a href="https://luisvalenzuela25.github.io/docs/iot.pdf"><img src="https://img.shields.io/badge/Internet_of_Things-Cisco-A8BCA1?style=for-the-badge&amp;labelColor=252337" alt="Introducción a IoT · Cisco Networking Academy · 2026" /></a>
-  <a href="https://luisvalenzuela25.github.io/docs/remote-work.pdf"><img src="https://img.shields.io/badge/Remote_Work-CertiProf-CEA7C8?style=for-the-badge&amp;labelColor=252337" alt="Remote Work Professional Certificate · CertiProf · 2026" /></a>
-  <a href="https://luisvalenzuela25.github.io/docs/trl.pdf"><img src="https://img.shields.io/badge/Madurez_Tecnol%C3%B3gica_TRL-CONCYTEC-D6AF95?style=for-the-badge&amp;labelColor=252337" alt="Gestión de madurez tecnológica TRL · CONCYTEC · 2025" /></a>
-  <a href="https://luisvalenzuela25.github.io/docs/scrum.pdf"><img src="https://img.shields.io/badge/Scrum_Foundation-CertiProf-A4ABD6?style=for-the-badge&amp;labelColor=252337" alt="Scrum Foundation Professional Certificate · CertiProf · 2023" /></a>
+  <a href="https://luisvalenzuela25.github.io/docs/bifpc.pdf"><img src="https://img.shields.io/badge/Business_Intelligence-CertiProf_%C2%B7_2026-B8A6FC?style=for-the-badge&amp;labelColor=252337" alt="Business Intelligence Foundation Professional Certificate · CertiProf · 2026" /></a>
+  <a href="https://luisvalenzuela25.github.io/docs/pentesting.pdf"><img src="https://img.shields.io/badge/Pentesting_Web-UNI_%C2%B7_2026-8EB8E5?style=for-the-badge&amp;labelColor=252337" alt="Pentesting web · UNI · 2026" /></a>
+  <a href="https://luisvalenzuela25.github.io/docs/cybersoc.pdf"><img src="https://img.shields.io/badge/CyberSOC-UNI_%C2%B7_2026-86C8BA?style=for-the-badge&amp;labelColor=252337" alt="CyberSOC · UNI · 2026" /></a>
+  <a href="https://luisvalenzuela25.github.io/docs/iot.pdf"><img src="https://img.shields.io/badge/Internet_of_Things-Cisco_%C2%B7_2026-A8BCA1?style=for-the-badge&amp;labelColor=252337" alt="Introducción a IoT · Cisco Networking Academy · 2026" /></a>
+  <a href="https://luisvalenzuela25.github.io/docs/remote-work.pdf"><img src="https://img.shields.io/badge/Remote_Work-CertiProf_%C2%B7_2026-CEA7C8?style=for-the-badge&amp;labelColor=252337" alt="Remote Work Professional Certificate · CertiProf · 2026" /></a>
+  <a href="https://luisvalenzuela25.github.io/docs/trl.pdf"><img src="https://img.shields.io/badge/Madurez_Tecnol%C3%B3gica_TRL-CONCYTEC_%C2%B7_2025-D6AF95?style=for-the-badge&amp;labelColor=252337" alt="Gestión de madurez tecnológica TRL · CONCYTEC · 2025" /></a>
+  <a href="https://luisvalenzuela25.github.io/docs/scrum.pdf"><img src="https://img.shields.io/badge/Scrum_Foundation-CertiProf_%C2%B7_2023-A4ABD6?style=for-the-badge&amp;labelColor=252337" alt="Scrum Foundation Professional Certificate · CertiProf · 2023" /></a>
 </p>
 
-<details>
-<summary><strong>Credential Details · Instituciones y fechas</strong></summary>
-
-<br />
-
-| Credencial | Institución | Año |
-| :--- | :--- | :---: |
-| Business Intelligence Foundation Professional Certificate | CertiProf | 2026 |
-| Pentesting web | Universidad Nacional de Ingeniería | 2026 |
-| CyberSOC | Universidad Nacional de Ingeniería | 2026 |
-| Introducción a IoT | Cisco Networking Academy | 2026 |
-| Remote Work Professional Certificate | CertiProf | 2026 |
-| Gestión de madurez tecnológica — TRL | CONCYTEC | 2025 |
-| Scrum Foundation Professional Certificate | CertiProf | 2023 |
-
-</details>
-
-## GitHub Activity
+## Actividad en GitHub
 
 <p align="center">
   <picture>
@@ -139,27 +95,6 @@ Credenciales en datos, ciberseguridad, tecnología y trabajo colaborativo. Cada 
   </picture>
 </p>
 
-## Beyond the Code
-
-Disfruto del fútbol, viajar y conocer nuevos lugares. En mis ratos libres también me gusta escuchar música y encontrar una buena serie para desconectarme.
-
----
-
 <p align="center">
   <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="100" alt="Gato animado programando" />
 </p>
-
-<h3 align="center">Let's Connect</h3>
-
-<p align="center">
-  Busco oportunidades de prácticas y proyectos donde aportar en datos y software,<br />
-  mientras continúo mi formación en ciberseguridad.
-</p>
-
-<p align="center">
-  <a href="https://luisvalenzuela25.github.io/">Conoce mi trabajo</a> ·
-  <a href="https://www.linkedin.com/in/luis-valenzuelav">Conectemos en LinkedIn</a> ·
-  <a href="mailto:luismartinvv25@gmail.com">Escríbeme</a>
-</p>
-
-<p align="center"><sub>Luis Valenzuela · Lima, Perú</sub></p>
