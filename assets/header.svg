@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Luis Valenzuela</title>
+  <desc id="desc">Ciencia de Datos, Desarrollo de Software y Ciberseguridad. Ingeniería Informática, UPCH, Lima, Perú.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#242244"><animate attributeName="stop-color" values="#242244;#16374c;#203f40;#242244" dur="24s" repeatCount="indefinite"/></stop>
+      <stop offset=".52" stop-color="#5a4a8b"><animate attributeName="stop-color" values="#5a4a8b;#315779;#316b70;#5a4a8b" dur="24s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#967fc0"><animate attributeName="stop-color" values="#967fc0;#6d8bba;#69a5a0;#967fc0" dur="24s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="rim"><stop stop-color="#c4b5fd"/><stop offset=".5" stop-color="#93c5fd"/><stop offset="1" stop-color="#99f6e4"/></linearGradient>
+    <pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M52 0H0V52" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1200V266Q900 320 600 277T0 288Z">
+    <animate attributeName="d" values="M0 0H1200V266Q900 320 600 277T0 288Z;M0 0H1200V285Q900 245 600 290T0 270Z;M0 0H1200V266Q900 320 600 277T0 288Z" dur="16s" repeatCount="indefinite"/>
+  </path>
+  <path fill="url(#grid)" d="M0 0H1200V262Q900 300 600 266T0 278Z"/>
+  <g fill="none" stroke="#d8d4ef" stroke-opacity=".13">
+    <circle cx="1090" cy="64" r="120"/><circle cx="1090" cy="64" r="85"/><circle cx="60" cy="220" r="90"/>
+    <path d="M36 80H170L220 30H330M930 205H1060L1120 145H1200"/>
+  </g>
+  <g fill="#ded7fa" fill-opacity=".75">
+    <circle cx="170" cy="80" r="3"/><circle cx="930" cy="205" r="3"/>
+    <circle cx="1090" cy="184" r="4"><animate attributeName="opacity" values=".25;1;.25" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="330" cy="30" r="2"/>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">
+    <text x="600" y="64" fill="#e1dcf3" font-size="13" letter-spacing="4">INGENIERÍA INFORMÁTICA · UPCH</text>
+    <text x="600" y="139" fill="#ffffff" font-size="62" font-weight="700" letter-spacing="-2">Luis Valenzuela</text>
+    <text x="600" y="184" fill="#f0edf9" font-size="22" font-weight="400">Ciencia de Datos · Desarrollo de Software · Ciberseguridad</text>
+    <path d="M510 209H690" stroke="url(#rim)" stroke-width="2" stroke-linecap="round"/>
+    <text x="600" y="242" fill="#e0dbef" font-size="14" letter-spacing="2">LIMA, PERÚ</text>
+  </g>
+</svg>
