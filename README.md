@@ -22,8 +22,6 @@ Soy **Luis Martin Valenzuela Valer**, estudiante de octavo ciclo en la UPCH. Me 
 - **Desarrollo de software:** backend, integración de servicios y pruebas de APIs.
 - **Ciberseguridad:** formación en pentesting web y operaciones SOC, con interés en la seguridad de aplicaciones.
 
-Actualmente realizo una rotación en TI en la **Clínica Dental Docente UPCH**, donde apoyo a usuarios, documento procedimientos y participo en propuestas de mejora.
-
 ## Herramientas con las que trabajo
 
 <p align="center">
