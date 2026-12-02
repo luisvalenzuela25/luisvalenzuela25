@@ -1,41 +1,82 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0b0e14,50:27243d,100:b8a6fc&amp;height=230&amp;section=header&amp;text=Luis%20Valenzuela&amp;fontSize=52&amp;fontColor=edeef3&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Ingenier%C3%ADa%20Inform%C3%A1tica%20%C2%B7%20UPCH%20%C2%B7%20Lima%2C%20Per%C3%BA&amp;descSize=17&amp;descAlignY=58" alt="Luis Valenzuela · Ingeniería Informática · UPCH" />
-
-### Ciencia de Datos · Desarrollo de Software · Ciberseguridad
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2700&amp;pause=1100&amp;color=B8A6FC&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Analizo+datos+y+entreno+modelos;Desarrollo+software+y+pruebo+APIs;Me+formo+en+seguridad+de+aplicaciones" alt="Analizo datos y entreno modelos. Desarrollo software y pruebo APIs. Me formo en seguridad de aplicaciones." />
-
-<p>Estudiante de Ingeniería Informática en la Universidad Peruana Cayetano Heredia.<br />Comparto proyectos, decisiones técnicas y lo que aprendo al construirlos en equipo.</p>
-
-<a href="https://luisvalenzuela25.github.io/"><img src="https://img.shields.io/badge/Explorar_portafolio-B8A6FC?style=for-the-badge&amp;logo=githubpages&amp;logoColor=0B0E14" alt="Explorar mi portafolio" /></a>
-<a href="https://www.linkedin.com/in/luis-valenzuelav"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Conectar en LinkedIn" /></a>
-<a href="mailto:luismartinvv25@gmail.com"><img src="https://img.shields.io/badge/Hablemos-252337?style=for-the-badge&amp;logo=gmail&amp;logoColor=B8A6FC" alt="Contactarme por correo" /></a>
-
-</div>
-
-## ABOUT ME
-
-Soy **Luis Martin Valenzuela Valer**, estudiante de octavo ciclo en la UPCH. Me gusta entender un problema antes de elegir las herramientas: revisar los datos, probar una solución y explicar las decisiones que tomé.
-
-- **Ciencia de datos:** preparación y análisis de datos, visualización y aprendizaje automático.
-- **Desarrollo de software:** backend, integración de servicios y pruebas de APIs.
-- **Ciberseguridad:** formación en pentesting web y operaciones SOC, con interés en la seguridad de aplicaciones.
-
-## Herramientas con las que trabajo
-
 <p align="center">
-<img src="https://skillicons.dev/icons?i=py,ts,js,php,cpp,html,css&amp;theme=dark&amp;perline=7" alt="Python, TypeScript, JavaScript, PHP, C++, HTML y CSS" />
+  <img src="./assets/header.svg" width="100%" alt="Luis Valenzuela · Ciencia de Datos · Desarrollo de Software · Ciberseguridad" />
 </p>
 
-| Área | Herramientas y conocimientos |
-| :--- | :--- |
-| **Datos y aprendizaje automático** | Python · SQL · Power BI · Pandas · NumPy · Matplotlib · PyTorch · Scikit-learn · SentencePiece |
-| **Desarrollo de software** | TypeScript · JavaScript · PHP · Laravel · Docker · Git · GitHub |
-| **Bases de datos y caché** | PostgreSQL · MySQL · MongoDB · Redis |
-| **Calidad e integración** | Postman · pruebas funcionales · APIs REST · WebSocket |
-| **Ciberseguridad — formación** | OWASP Top 10 · pentesting web · SQLi · XSS · operaciones SOC |
-| **Prototipado** | Raspberry Pi · Arduino · Onshape |
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1300&amp;color=B8A6FC&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=45&amp;lines=De+los+datos+a+una+decisi%C3%B3n.;De+una+idea+a+software+que+puedo+probar.;De+la+curiosidad+a+la+seguridad+de+aplicaciones." width="760" alt="De los datos a una decisión. De una idea a software que puedo probar. De la curiosidad a la seguridad de aplicaciones." />
+</p>
+
+<p align="center">
+  <a href="https://luisvalenzuela25.github.io/"><img src="https://img.shields.io/badge/PORTAFOLIO-B8A6FC?style=for-the-badge&amp;logo=githubpages&amp;logoColor=151322" alt="Visitar mi portafolio" /></a>
+  <a href="https://www.linkedin.com/in/luis-valenzuelav"><img src="https://img.shields.io/badge/LINKEDIN-252337?style=for-the-badge&amp;logo=linkedin&amp;logoColor=B8A6FC" alt="Conectar en LinkedIn" /></a>
+  <a href="mailto:luismartinvv25@gmail.com"><img src="https://img.shields.io/badge/CONTACTO-252337?style=for-the-badge&amp;logo=gmail&amp;logoColor=B8A6FC" alt="Escribirme un correo" /></a>
+</p>
+
+<p align="center">
+  <a href="#sobre-mí">Sobre mí</a> ·
+  <a href="#herramientas-y-conocimientos">Stack</a> ·
+  <a href="#experiencia-aplicada">Experiencia</a> ·
+  <a href="#formación-complementaria">Certificaciones</a>
+</p>
+
+---
+
+## Sobre mí
+
+Soy **Luis Martin Valenzuela Valer**, estudiante de octavo ciclo de Ingeniería Informática en la **Universidad Peruana Cayetano Heredia**. Me interesa conectar el análisis de datos con el desarrollo de software y seguir aprendiendo a construir aplicaciones más seguras.
+
+En mis proyectos he preparado datos académicos, entrenado modelos de traducción y participado en la integración y prueba de servicios. Aquí comparto ese trabajo y mi contribución en cada proyecto; en mi portafolio explico las decisiones y las evidencias con más detalle.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<strong>01 / Ciencia de Datos</strong><br /><br />
+Preparación y análisis de datos, visualización y aprendizaje automático.<br /><br />
+<code>Python</code> <code>SQL</code> <code>Power BI</code> <code>PyTorch</code>
+</td>
+<td width="34%" valign="top">
+<strong>02 / Desarrollo de Software</strong><br /><br />
+Backend, integración de servicios y pruebas para comprobar su comportamiento.<br /><br />
+<code>PHP</code> <code>Laravel</code> <code>TypeScript</code> <code>Docker</code>
+</td>
+<td width="33%" valign="top">
+<strong>03 / Ciberseguridad</strong><br /><br />
+Formación en pentesting web y operaciones SOC; interés en seguridad de aplicaciones.<br /><br />
+<code>OWASP Top 10</code> <code>SQLi</code> <code>XSS</code>
+</td>
+</tr>
+</table>
+
+## Herramientas y conocimientos
+
+### Datos y aprendizaje automático
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn&amp;theme=dark" height="44" alt="Python, PyTorch y Scikit-learn" />
+</p>
+
+**Análisis y visualización:** SQL · Power BI · Pandas · NumPy · Matplotlib · Streamlit  
+**Modelos y lenguaje:** PyTorch · Scikit-learn · Transformers · SentencePiece
+
+### Desarrollo, integración y calidad
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,php,laravel,docker,git,postman&amp;theme=dark" height="44" alt="TypeScript, JavaScript, PHP, Laravel, Docker, Git y Postman" />
+</p>
+
+**Desarrollo:** TypeScript · JavaScript · PHP · Laravel · HTML · CSS  
+**Integración y pruebas:** APIs REST · WebSocket · Postman · pruebas funcionales · Docker Compose
+
+### Bases de datos y prototipado
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,raspberrypi,arduino&amp;theme=dark" height="44" alt="PostgreSQL, MySQL, MongoDB, Redis, Raspberry Pi y Arduino" />
+</p>
+
+**Datos:** PostgreSQL · MySQL · MongoDB · Redis  
+**Prototipado:** Raspberry Pi · Arduino · Onshape
+
+**Ciberseguridad — formación:** OWASP Top 10 · pentesting web · SQLi · XSS · operaciones SOC.
 
 ## Experiencia aplicada
 
@@ -46,19 +87,22 @@ Clínica Dental Docente · UPCH | Octubre de 2026 – actualidad
 - Documentación de procedimientos para usuarios y apoyo en aplicaciones internas.
 - Análisis del ingreso de pacientes y elaboración de una propuesta de digitalización con alcance, riesgos y planificación de un piloto.
 
-Trabajar con usuarios me está ayudando a escuchar mejor, explicar las soluciones con claridad y documentar lo necesario para que otras personas puedan continuar el trabajo.
+Esta experiencia me está enseñando a escuchar a los usuarios, explicar las soluciones con claridad y dejar documentación útil para quien continúe el trabajo.
 
 ## Formación complementaria
 
+<p>
+  <a href="https://luisvalenzuela25.github.io/docs/bifpc.pdf"><img src="https://img.shields.io/badge/Business_Intelligence-CertiProf-655294?style=flat-square" alt="Certificado de Business Intelligence, CertiProf" /></a>
+  <a href="https://luisvalenzuela25.github.io/docs/pentesting.pdf"><img src="https://img.shields.io/badge/Pentesting_Web-UNI-43788A?style=flat-square" alt="Certificado de Pentesting Web, UNI" /></a>
+  <a href="https://luisvalenzuela25.github.io/docs/cybersoc.pdf"><img src="https://img.shields.io/badge/CyberSOC-UNI-43788A?style=flat-square" alt="Certificado de CyberSOC, UNI" /></a>
+</p>
+
 <details>
-<summary><strong>Ver mis siete certificaciones</strong></summary>
+<summary><strong>Consultar las siete credenciales y sus documentos</strong></summary>
 
 <br />
 
-
-## Contribution Snake
-
-| Certificación | Institución | Año |
+| Credencial | Institución | Año |
 | :--- | :--- | :---: |
 | [Business Intelligence Foundation Professional Certificate](https://luisvalenzuela25.github.io/docs/bifpc.pdf) | CertiProf | 2026 |
 | [Pentesting web](https://luisvalenzuela25.github.io/docs/pentesting.pdf) | Universidad Nacional de Ingeniería | 2026 |
@@ -70,28 +114,27 @@ Trabajar con usuarios me está ayudando a escuchar mejor, explicar las solucione
 
 </details>
 
+## Actividad en GitHub
+
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisvalenzuela25/luisvalenzuela25/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luisvalenzuela25/luisvalenzuela25/output/github-snake.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/luisvalenzuela25/luisvalenzuela25/output/github-snake.svg" alt="Animación de mi gráfico de contribuciones en GitHub" />
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisvalenzuela25/luisvalenzuela25/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luisvalenzuela25/luisvalenzuela25/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/luisvalenzuela25/luisvalenzuela25/output/github-snake.svg" width="100%" alt="Animación de mis contribuciones en GitHub" />
+  </picture>
 </p>
 
 ## Fuera del código
 
-Disfruto del fútbol, viajar y conocer nuevos lugares. En mis ratos libres también me gusta escuchar música y ver alguna serie.
+Disfruto del fútbol, viajar y conocer nuevos lugares. También disfruto escuchar música y encontrar una buena serie para desconectarme.
 
 ---
 
-<div align="center">
+<p align="center">
+  <strong>Busco oportunidades para aprender y aportar en datos, software y seguridad de aplicaciones.</strong><br /><br />
+  <a href="https://luisvalenzuela25.github.io/">Conoce mi trabajo</a> ·
+  <a href="https://www.linkedin.com/in/luis-valenzuelav">Conectemos en LinkedIn</a> ·
+  <a href="mailto:luismartinvv25@gmail.com">Escríbeme</a>
+</p>
 
-**¿Conversamos sobre datos, software o un próximo proyecto?**
-
-[Portafolio](https://luisvalenzuela25.github.io/) · [LinkedIn](https://www.linkedin.com/in/luis-valenzuelav) · [Correo](mailto:luismartinvv25@gmail.com)
-
-<sub>Perfil de Luis Valenzuela · Proyectos, aprendizaje y colaboración.</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:b8a6fc,50:27243d,100:0b0e14&amp;height=90&amp;section=footer" alt="" />
-
-</div>
+<p align="center"><sub>Luis Valenzuela · Lima, Perú</sub></p>
